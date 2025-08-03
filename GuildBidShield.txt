@@ -1,0 +1,12 @@
+## Title: GuildBidShield
+## APIVersion: 101042
+## Description: Prevents accidental guild kiosk overbids.
+## Author: ysims
+## Version: 0.1
+## DependsOn: LibAddonMenu-2.0
+## SavedVariables: GuildBidShieldSavedVars
+
+Constants.lua
+QuickBidUI.lua
+Settings.lua
+GuildBidShield.lua
